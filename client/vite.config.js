@@ -10,7 +10,7 @@ export default defineConfig(({ mode }) => {
     server: {
       proxy: mode === 'development' ? {
         '/api': {
-          target: 'http://localhost:8000',
+          target: 'https://car-rantal-systemm.onrender.com',
           changeOrigin: true,
           secure: false,
         },
